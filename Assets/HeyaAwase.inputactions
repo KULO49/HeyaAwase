@@ -1,0 +1,135 @@
+{
+    "version": 1,
+    "name": "HeyaAwase",
+    "maps": [
+        {
+            "name": "Player",
+            "id": "df3462b6-feeb-4d48-92bb-39c031012d00",
+            "actions": [
+                {
+                    "name": "CangeCamera01",
+                    "type": "Button",
+                    "id": "c607939e-4503-4200-a0e0-891dd89225f6",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "CangeCamera02",
+                    "type": "Button",
+                    "id": "3b667923-1bcf-4e49-be16-bec2cafa5ff1",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "CangeCamera03",
+                    "type": "Button",
+                    "id": "e419a03a-6122-4ba5-8932-930176e08907",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "CangeCamera04",
+                    "type": "Button",
+                    "id": "6a118442-68a7-4f64-b1ba-0402dd456e78",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Click",
+                    "type": "Button",
+                    "id": "6b1e8833-316b-4650-8f29-53ee681ce23d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "CameraMove",
+                    "type": "Button",
+                    "id": "22876dc7-8ee7-4689-9feb-95a5ac1f2a8c",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "1b7e2366-8fb2-4336-a161-b6c4388d0504",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "CangeCamera01",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "5adb4bd1-f728-461b-8810-16be3d3f3b48",
+                    "path": "<Keyboard>/2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "CangeCamera02",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "006edf36-3416-4bdb-abbd-197448d8f42b",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "CangeCamera03",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1e049e32-998a-447f-ad34-e10943543000",
+                    "path": "<Keyboard>/4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "CangeCamera04",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "87d4c977-5724-49a6-b648-c9ec35547699",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "58239ff6-0de9-49bf-910a-9723edaf0f86",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "CameraMove",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
